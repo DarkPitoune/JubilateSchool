@@ -191,7 +191,7 @@ const StudentCalendar = () => {
               locale={lang === "fr" ? "fr" : "en"}
               eventClick={handleEventClick}
               events={calendarEvents}
-              slotMinTime="07:00:00"
+              slotMinTime="06:00:00"
               slotMaxTime="22:00:00"
               allDaySlot={false}
               height="auto"
